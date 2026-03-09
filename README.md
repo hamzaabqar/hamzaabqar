@@ -12,7 +12,7 @@
 -  **10 years** designing and building distributed systems, microservices & cloud architectures
 -  Currently deep-diving into **MCP (Model Context Protocol)** + **LLM integration** with Spring Boot
 -  My niche: **Hexagonal Architecture + DDD + Event-Driven** systems that scale with the business
--  Tech Lead @ **Disneyland Paris** — leading architecture & delivery on [disneyland paris.com](https://www.disneylandparis.com)
+-  Tech Lead @ **Disneyland Paris** — leading architecture & delivery on [disneylandparis.com](https://www.disneylandparis.com)
 -  Available as **Freelance** Architect & Tech Lead for complex projects
 
 ---
